@@ -1,0 +1,6 @@
+interface:
+  display_name: "מוח עסקים ויזמות"
+  short_description: "אבחון עסקי חד, מערכות פשוטות ותוכנית ביצוע לשבוע הקרוב"
+  default_prompt: "השתמש ב-$business-entrepreneurship-brain כדי לנתח את האתגר העסקי שלי ולבנות תוכנית פעולה פשוטה ומדידה."
+policy:
+  allow_implicit_invocation: true

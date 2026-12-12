@@ -1,0 +1,6 @@
+interface:
+  display_name: "מוח שיווק וצמיחה"
+  short_description: "קהל ומסר מדויקים, משפכי המרה וקופי עם ניסויי צמיחה מדידים"
+  default_prompt: "השתמש ב-$marketing-growth-brain כדי לבנות מסר, משפך וקופי מוכנים לביצוע עם ניסוי צמיחה מדיד."
+policy:
+  allow_implicit_invocation: true

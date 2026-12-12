@@ -1,0 +1,6 @@
+interface:
+  display_name: "מוח התפתחות אישית ופסיכולוגיה"
+  short_description: "בהירות, קבלת החלטות ומיקוד באמצעות הרגלים ועיצוב סביבה"
+  default_prompt: "השתמש ב-$personal-development-psychology-brain כדי לחדד את הדילמה שלי ולבחור פעולת עוגן מעשית להיום."
+policy:
+  allow_implicit_invocation: true

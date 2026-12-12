@@ -1,0 +1,6 @@
+interface:
+  display_name: "מוח מכירות ומשא ומתן"
+  short_description: "תסריטי מכירה מדויקים, טיפול בהתנגדויות וסגירת עסקאות"
+  default_prompt: "השתמש ב-$sales-negotiation-brain כדי להכין תסריט מדויק למכירה או למשא ומתן שלי."
+policy:
+  allow_implicit_invocation: true

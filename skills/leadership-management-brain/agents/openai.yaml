@@ -1,0 +1,6 @@
+interface:
+  display_name: "מוח מנהיגות וניהול"
+  short_description: "גיוס וצוותים, אחריותיות, שיחות קשות ומעקב ניהולי פשוט"
+  default_prompt: "השתמש ב-$leadership-management-brain כדי לנתח את האתגר הניהולי שלי ולבנות תסריט שיחה ומעקב לשבועיים."
+policy:
+  allow_implicit_invocation: true
